@@ -1,0 +1,20 @@
+EST4 EXTRATOR CORPORATIVO v5.1
+
+CORREÇÃO v5.1
+- Corrigida a estrutura XML do XLSX para compatibilidade com Microsoft Excel.
+- Corrigida a ordem OOXML entre autoFilter e mergeCells.
+- Adicionada higienização de caracteres inválidos em células XML.
+
+USO
+1. Coloque os HTMLs exportados pelo 4-CU na pasta HTML.
+2. Mantenha os projetos EST4 .zip na pasta Projeto.
+3. Dê dois cliques em "Executar EST4.bat".
+4. Escolha todos os painéis, painel, andar ou painel + andar.
+5. Os resultados serão criados em Saida.
+
+SAÍDAS
+- Falhas_EST4_[filtro]_[data_hora].xlsx
+- resumo_EST4_[filtro]_[data_hora].txt
+
+O programa usa caminhos relativos à própria pasta e seleciona automaticamente
+a maior versão do projeto EST4 disponível na pasta Projeto.
