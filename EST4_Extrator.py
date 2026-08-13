@@ -2,45 +2,6 @@
 # -*- coding: utf-8 -*-
 """
 EST4 Extrator Corporativo v5.1
-
-Automação portátil para uso em pasta sincronizada do OneDrive.
-
-Estrutura esperada (relativa ao próprio script/EXE):
-
-    00 - Extração/
-    ├── EST4_Extrator.py
-    ├── Executar EST4.bat
-    ├── Projeto/
-    │   ├── EBT_2.14.0.2_2.zip
-    │   └── projetos futuros...
-    ├── HTML/
-    │   └── relatórios exportados do 4-CU
-    └── Saida/
-
-Características:
-- Não usa caminhos fixos como C:\\Users\\...
-- Seleciona automaticamente o projeto EST4 de maior versão em Projeto\\
-- Usa o ProjectZip.xml como fonte de verdade para Serial Number/ID
-- Não usa SQLite compartilhado
-- Compara o projeto atual com a versão anterior, se existir
-- Permite: todos os painéis, um painel, um andar, painel + andar
-- Gera SOMENTE dois arquivos por execução:
-    * Falhas_EST4_[filtro]_[data_hora].xlsx
-    * resumo_EST4_[filtro]_[data_hora].txt
-- O XLSX é gerado diretamente em OOXML usando apenas a biblioteca padrão do Python
-- Preparado para futuramente ser empacotado em .exe (PyInstaller)
-
-Uso interativo (recomendado):
-    dê dois cliques em Executar EST4.bat
-
-Uso por linha de comando:
-    python EST4_Extrator.py --todos
-    python EST4_Extrator.py --painel P3
-    python EST4_Extrator.py --andar 22
-    python EST4_Extrator.py --painel P2 --andar 22
-
-Opcionalmente, force um projeto específico:
-    python EST4_Extrator.py --todos --projeto "Projeto\\EBT_2.14.0.2_2.zip"
 """
 
 from __future__ import annotations
