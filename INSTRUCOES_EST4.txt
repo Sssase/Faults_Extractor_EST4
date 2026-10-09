@@ -1,9 +1,6 @@
 EST4 EXTRATOR CORPORATIVO v5.1
 
-CORREÇÃO v5.1
-- Corrigida a estrutura XML do XLSX para compatibilidade com Microsoft Excel.
-- Corrigida a ordem OOXML entre autoFilter e mergeCells.
-- Adicionada higienização de caracteres inválidos em células XML.
+
 
 USO
 1. Coloque os HTMLs exportados pelo 4-CU na pasta HTML.
